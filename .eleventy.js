@@ -16,7 +16,7 @@ eleventyConfig.on("eleventy.before", async () => {
 
 // Re-run the build when the scene file changes during npm run start
 eleventyConfig.addWatchTarget("./_src/threeScene.js");
-eleventyConfig.addPassthroughCopy("./_src/threed-images/");
+eleventyConfig.addPassthroughCopy("./_src/img");
     eleventyConfig.addPassthroughCopy({
   "node_modules/@11ty/is-land/is-land.js": "js/is-land.js",
   "node_modules/petite-vue/dist/petite-vue.es.js": "js/petite-vue.js"
