@@ -1,35 +1,28 @@
 <head>
-<link rel="stylesheet" href="css/CSS.css">
+<link rel="stylesheet" href="css/Gallery.css">
 <script type="module" src="js/is-land.js"></script>
 <nav class="site">
-    <a href="index.html">Home</a> <a href="gallery.html">Gallery</a>
+    <a href="index.html">Home</a> <a href="gallery.html">Gallery</a> <a href="guide.html">Guide</a>
 </nav>
 </head>
 <h2>Welcome to my gallery.</h2>
-<p>Please press all buttons</p>
+<p>Please press all buttons to view information.</p>
+<h1>This images are taken from games that have caused controversy due to AI use.</h1>
 
 
 <div id="gallery" v-scope="{ active: 'all' }">
   <div class="filters">
     <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
-    <button @click="active = 'Fish'" :class="{ on: active === 'Fish' }" :aria-pressed="active === 'sketches'">Fish</button>
-    <button @click="active = 'Frames'" :class="{ on: active === 'Frames' }" :aria-pressed="active === 'photos'">Frames</button>
-    <button @click="active = 'Misc'" :class="{ on: active === 'Misc' }" :aria-pressed="active === 'type'">Misc</button>
+    <button @click="active = 'Positive'" :class="{ on: active === 'Positive' }" :aria-pressed="active === 'sketches'">Positive</button>
+    <button @click="active = 'Negative'" :class="{ on: active === 'Negative' }" :aria-pressed="active === 'Black Ops 7'">Negative</button>
   </div>
-  <section class ="topic" v-show="active === 'all' || active === 'Fish'">
-    <h3>Fish</h3>
-    <img src="img/Fish/giant squid.jpg" alt="Squid">
-    <img src="img/Fish/great white shark.jpg" alt="Shark">
+  <section class ="topic" v-show="active === 'all' || active === 'Big Walk'">
+    <h3>Big Walk</h3>
+    <img src="img/examples/big-walk.avif" alt="Big Walk">
   </section>
-  <section class ="topic" v-show="active === 'all' || active === 'Frames'">
-   <h3>Frames</h3>
-   <img src="img/Frames/follie.webp" alt="Follie">
-   <img src="img/Frames/grendel.jpg" alt="Grendel">
-  </section>
-  <section class ="topic" v-show="active === 'all' || active === 'Misc'">
-    <h3>Misc</h3>
-    <img src="img/Misc/eagle.jpg" alt="Eagle">
-    <img src="img/Misc/emperor.jpg" alt="Emperor">
+  <section class ="topic" v-show="active === 'all' || active === 'Black Ops 7'">
+    <h3>Black Ops 7</h3>
+    <img src="img/examples/blackops7.webp" alt="blackops7">
   </section>
 </div>
 

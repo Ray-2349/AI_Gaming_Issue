@@ -1,0 +1,25 @@
+body{
+    background-color: green;
+}
+
+h2{
+    color: lightblue;
+    text-align: center;
+}
+
+h3{
+    color: azure;
+}
+
+.filters button.on {
+  font-weight: bold;
+  text-decoration: underline;
+}
+.topic img {
+  max-width: 20rem;
+  margin: 0.5rem;
+}
+
+navbar{
+  color: red;
+}
