@@ -1,9 +1,15 @@
 ---
 title: "AI in Gaming: A Beginner's Guide"
-layout: base.njk
 permalink: guide.html
 ---
+<head>
+<link rel="stylesheet" href="css/Home.css">
+<script type="module" src="js/is-land.js"></script>
+{% include "navbar.html" %}
+</head>
+
 {% set sections = collections.section | sort(false, false, "data.order") %}
+
 
 <main>
   <h1>{{ title }}</h1>

@@ -1,14 +1,19 @@
 body{
-    background-color: blue;
+    background-color: lightblue;
 }
 
 h2{
-    color: lightblue;
+    color: darkblue;
     text-align: center;
 }
 
 h3{
-    color: azure;
+    color: darkblue;
+}
+
+p{
+  font-size: large;
+  color:black
 }
 
 .filters button.on {
