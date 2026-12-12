@@ -11,16 +11,21 @@ base.njk
 <div id="gallery" v-scope="{ active: 'all' }">
   <div class="filters">
     <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
-    <button @click="active = 'Positive'" :class="{ on: active === 'Positive' }" :aria-pressed="active === 'sketches'">Positive</button>
-    <button @click="active = 'Negative'" :class="{ on: active === 'Negative' }" :aria-pressed="active === 'Black Ops 7'">Negative</button>
+    <button @click="active = 'Positive'" :class="{ on: active === 'Positive' }" :aria-pressed="active === 'Positive'">Positive</button>
+    <button @click="active = 'Negative'" :class="{ on: active === 'Negative' }" :aria-pressed="active === 'negative'">Negative</button>
+    <button @click="active = 'Mixed'" :class="{ on: active === 'Mixed' }" :aria-pressed="active === 'mixed'">Mixed</button>
   </div>
-  <section class ="topic" v-show="active === 'all' || active === 'Big Walk'">
+  <section class ="topic" v-show="active === 'all' || active === 'Positive'">
     <h3>Big Walk</h3>
     <img src="img/examples/big-walk.avif" alt="Big Walk">
   </section>
-  <section class ="topic" v-show="active === 'all' || active === 'Black Ops 7'">
+  <section class ="topic" v-show="active === 'all' || active === 'Negative'">
     <h3>Black Ops 7</h3>
     <img src="img/examples/blackops7.webp" alt="blackops7">
+  </section>
+  <section class ="topic" v-show="active === 'all' || active === 'Mixed'">
+    <h3>Fortnite</h3>
+    <img src="img/examples/Darth vader.jpg" alt="Darth Vader">
   </section>
 </div>
 
