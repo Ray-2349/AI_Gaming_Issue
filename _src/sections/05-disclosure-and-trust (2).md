@@ -10,6 +10,4 @@ One of the hardest questions is **where to draw the line**. Is a game "made with
 - What should studios tell players, and when?
 - Who decides what's acceptable: players, award juries, or developers?
 
-### Resource
 
-- ['Big Walk' and the Question Nobody Can Answer About AI](https://epiloguegaming.com/big-walk-and-the-question-nobody-can-answer-about-ai/) (Flora Merigold, Epilogue Gaming, 2026) uses the *Big Walk* case to show why the industry has no clear standard yet. It's a great example of how complicated "AI or not" really is.
