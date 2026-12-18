@@ -25,6 +25,11 @@ p{
   margin: 0.5rem;
 }
 
-navbar{
-  color: red;
+nav {
+    background-color: black;
+    font-weight:bold;
+    padding:1em;
+    margin:2px;
+    position: relative; /* or fixed/sticky */
+    z-index: 100;
 }

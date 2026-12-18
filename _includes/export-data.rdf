@@ -1,0 +1,543 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:vcard="http://nwalsh.com/rdf/vCard#">
+    <bib:Document rdf:about="https://arstechnica.com/gaming/2026/10/report-epic-games-goes-all-in-on-ai-for-disney-collaboration/">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website><dc:title>Ars Technica</dc:title></z:Website>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Orland</foaf:surname>
+                        <foaf:givenName>Kyle</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>Epic Games reportedly pivoting to &quot;AI first&quot; game development model</dc:title>
+        <dcterms:abstract>No more hand-written code&quot; or AI-free art for delayed Marvel/Star Wars shooter.</dcterms:abstract>
+        <dc:date>2026-10-12T20:59:50+00:00</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://arstechnica.com/gaming/2026/10/report-epic-games-goes-all-in-on-ai-for-disney-collaboration/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-10-15 19:12:25</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+    </bib:Document>
+    <bib:Document rdf:about="https://epiloguegaming.com/big-walk-and-the-question-nobody-can-answer-about-ai/">
+        <z:itemType>blogPost</z:itemType>
+        <dcterms:isPartOf>
+           <z:Blog><dc:title>Epilogue Gaming</dc:title></z:Blog>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Merigold</foaf:surname>
+                        <foaf:givenName>Flora</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>‘Big Walk’ and the Question Nobody Can Answer About AI</dc:title>
+        <dcterms:abstract>House House likely did not expect to become the center of one of the year’s most revealing discussions about artificial intelligence in video game design. Yet after the studio disclosed that Big Walk, their...</dcterms:abstract>
+        <dc:date>2026-11-13T11:00:00+00:00</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://epiloguegaming.com/big-walk-and-the-question-nobody-can-answer-about-ai/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-12-03 20:21:30</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+    </bib:Document>
+    <bib:Article rdf:about="https://pmc.ncbi.nlm.nih.gov/articles/PMC12193870/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2079-3200"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Alharthi</foaf:surname>
+                        <foaf:givenName>Sultan A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>gen ai</dc:subject>
+        <dc:title>Generative AI in Game Design: Enhancing Creativity or Constraining Innovation?</dc:title>
+        <dcterms:abstract>Generative AI tools are increasingly being integrated into game design and development workflows, offering new possibilities for creativity, efficiency, and innovation. This paper explores the evolving role of these tools from the perspective of game designers and developers, focusing on the benefits and challenges they present in fostering creativity. Through a mixed-method study, we conducted an online survey (n = 42) with game design professionals, followed by in-depth online interviews (n = 9), to investigate how generative AI influences the creative process, decision-making, and artistic vision. Our findings reveal that while generative AI accelerates ideation, enhances prototyping, and automates repetitive tasks, it also raises concerns about originality, creative dependency, and undermine of human-authored content. Future work will aim to address these challenges by investigating strategies to balance leveraging AI’s capabilities with preserving the integrity of human creativity. This includes developing collaborative human-AI workflows that maintain human oversight, designing systems that support rather than replace creative decision-making, and establishing ethical guidelines to ensure transparency, accountability, and authorship in AI-assisted content creation. By doing so, we aim to contribute to a more nuanced understanding of generative AI’s role in creative practices and its implications for the game design and development lifecycle.</dcterms:abstract>
+        <dc:date>2025-5-24</dc:date>
+        <bib:pages>60</bib:pages>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://pmc.ncbi.nlm.nih.gov/articles/PMC12193870/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-10 17:14:31</dcterms:dateSubmitted>
+        <z:PMID>40558810</z:PMID>
+        <z:PMCID>PMC12193870</z:PMCID>
+        <z:shortTitle>Generative AI in Game Design</z:shortTitle>
+        <z:libraryCatalog>PubMed Central</z:libraryCatalog>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2079-3200">
+        <dc:title>Journal of Intelligence</dc:title>
+        <prism:volume>13</prism:volume>
+        <prism:number>6</prism:number>
+        <dcterms:alternative>J Intell</dcterms:alternative>
+        <dc:identifier>DOI 10.3390/jintelligence13060060</dc:identifier>
+        <dc:identifier>ISSN 2079-3200</dc:identifier>
+    </bib:Journal>
+    <rdf:Description rdf:about="urn:isbn:9798400722783">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dcterms:isPartOf>
+                   <bib:Series><dc:title>CHI '26</dc:title></bib:Series>
+                </dcterms:isPartOf>
+                <dc:title>Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems</dc:title>
+                <dc:identifier>DOI 10.1145/3772318.3791206</dc:identifier>
+                <dc:identifier>ISBN 9798400722783</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>Association for Computing Machinery</foaf:name>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>New York, NY, USA</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ternar</foaf:surname>
+                        <foaf:givenName>Dan-Alexandru</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Denisova</foaf:surname>
+                        <foaf:givenName>Alena</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cunha</foaf:surname>
+                        <foaf:givenName>João Miguel</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kultima</foaf:surname>
+                        <foaf:givenName>Annakaisa</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Guckelsberger</foaf:surname>
+                        <foaf:givenName>Christian</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>gen ai</dc:subject>
+        <dc:title>Generative AI in Game Development: A Qualitative Research Synthesis</dc:title>
+        <dcterms:abstract>Generative Artificial Intelligence (GenAI) is currently reshaping game development practices, production pipelines, and value networks in an unprecedentedly pervasive manner with cascading consequences remaining unclear. In the last five years since GenAI’s inception, a growing body of qualitative research has explored these early transformations from different settings and demographic angles. However, these studies often contextualise and consolidate their findings weakly with related work; for research to keep up with and support stakeholders in this development, the current moment calls for a synthesis of the findings emerged thus far. Here, we address this need through a qualitative research synthesis via meta-ethnography. We followed PRISMA-S to systematically search the relevant literature from 2020-2025, including major HCI and games research databases. We then synthesised the ten eligible studies, conducting reciprocal translation and line-of-argument synthesis guided by eMERGe, informed by CASP quality appraisal. We identified nine overarching themes, provide recommendations, and contextualise our insights in wider game production trajectories. With this work, we seek to provide practitioners, researchers and policy-makers with grounded insights to guide practice, research and governance.</dcterms:abstract>
+        <dc:date>April 13, 2026</dc:date>
+        <bib:pages>1–24</bib:pages>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://dl.acm.org/doi/10.1145/3772318.3791206</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-03 00:00:00</dcterms:dateSubmitted>
+        <z:shortTitle>Generative AI in Game Development</z:shortTitle>
+        <z:libraryCatalog>ACM Digital Library</z:libraryCatalog>
+    </rdf:Description>
+    <bib:Document rdf:about="https://www.gamedeveloper.com/business/one-third-of-game-workers-use-generative-ai-but-half-think-it-s-bad-for-the-industry">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website><dc:title>Game Developer</dc:title></z:Website>
+        </dcterms:isPartOf>
+        <dc:title>One third of game workers using genAI, but half think it's bad</dc:title>
+        <dcterms:abstract>The 2026 State of the Game Industry reports one-third of game workers are using gen AI, and half of the respondents think it's having a negative impact.</dcterms:abstract>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.gamedeveloper.com/business/one-third-of-game-workers-use-generative-ai-but-half-think-it-s-bad-for-the-industry</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-10 17:24:30</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+    </bib:Document>
+    <bib:Article rdf:about="https://ezaccess.libraries.psu.edu/login?url=https://doi.org/10.1007/979-8-8688-2439-5">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>Springer Nature eBook</dc:title>
+                <dc:identifier>DOI 10.1007/979-8-8688-2439-5</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gupta</foaf:surname>
+                        <foaf:givenName>Shesh Narayan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <bib:contributors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>SpringerLink (Online service)</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:contributors>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Artificial Intelligence</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Artificial intelligence</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Computer games</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Game Development</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Programming</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Generative AI for Game Development: Crafting Narrative Worlds with Machines</dc:title>
+        <dcterms:abstract>In the era of Generative AI, creating immersive and adaptive experiences in game development has become more innovative and practical than ever before. This book looks to deepen your expertise in using tools such as GPT, DALL-E, and VADER to design dynamic narratives, procedurally generated content, and create AI-powered gameplay. Divided into six parts, you will start from building foundational concepts to implementing advanced projects. Early chapters establish a shared understanding of narrative structures, interactive storytelling types, and tools like Twine, Flask and Python. It then progresses to designing branching story frameworks, crafting emotionally adaptive narratives, and creating AI-driven characters with dynamic dialogue and behavioral depth. Further chapters focus on procedural generation for world building, showing how to leverage AI for dynamic environments, levels, and storytelling events. A dedicated section dives into C# and Unity, providing hands-on projects such as integrating AI for real-time narrative adaptation, dynamic NPC behavior, and procedural world generation in Unity. These patterns are also revisited in non-game contexts to highlight their broader applicability. This book equips you with knowledge to master Generative AI tools and techniques for creating sophisticated, interactive games. Whether you're looking to enhance your current workflows or explore new creative frontiers, this book guides you to building engaging, adaptive, and innovative experiences that blend AI technology with human creativity. What You Will Learn • Master designing dynamic narratives and characters with Generative AI • Learn to integrate AI into game development with C# and Unity • Find out how to leverage AI for procedural world building and interactive experiences</dcterms:abstract>
+        <dc:date>2026</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ezaccess.libraries.psu.edu/login?url=https://doi.org/10.1007/979-8-8688-2439-5</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-03 14:23:29</dcterms:dateSubmitted>
+        <z:shortTitle>Generative AI for Game Development</z:shortTitle>
+        <z:libraryCatalog>Library Catalog (Blacklight)</z:libraryCatalog>
+        <dc:subject>
+           <dcterms:LCC><rdf:value>QA76.76.C672</rdf:value></dcterms:LCC>
+        </dc:subject>
+    </bib:Article>
+    <bib:Book rdf:about="urn:isbn:9781394245567">
+        <z:itemType>book</z:itemType>
+        <dc:title>Generative AI in Practice</dc:title>
+        <dcterms:abstract>An indispensable look at the next frontier of technological advancement and its impact on our world Generative AI is rewriting the rulebook with its seemingly endless capabilities, from crafting...</dcterms:abstract>
+        <dc:identifier>ISBN 9781394245567</dc:identifier>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://learning.oreilly.com/library/view/generative-ai-in/9781394245567/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-03 14:33:13</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>learning.oreilly.com</z:libraryCatalog>
+    </bib:Book>
+    <bib:Document rdf:about="https://phrase.com/blog/posts/ai-gaming-personalization-efficiency-localization/">
+        <z:itemType>blogPost</z:itemType>
+        <dcterms:isPartOf>
+           <z:Blog><dc:title>Phrase</dc:title></z:Blog>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Owen</foaf:surname>
+                        <foaf:givenName>Matt</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>The AI revolution in gaming: personalization, efficiency, and the bottom line</dc:title>
+        <dcterms:abstract>Discover how artificial intelligence is reshaping the gaming industry &amp; learn how studios are using AI to boost engagement and reduce costs.</dcterms:abstract>
+        <dc:date>2025-06-19T08:10:00+00:00</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://phrase.com/blog/posts/ai-gaming-personalization-efficiency-localization/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-03 14:21:10</dcterms:dateSubmitted>
+        <z:shortTitle>The AI revolution in gaming</z:shortTitle>
+        <z:language>en-US</z:language>
+    </bib:Document>
+    <bib:Document rdf:about="https://restofworld.org/2026/ai-video-games-developer-jobs/">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website><dc:title>Rest of World</dc:title></z:Website>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Genç</foaf:surname>
+                        <foaf:givenName>Kaya</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>AI is shrinking video game development teams to one</dc:title>
+        <dcterms:abstract>AI is helping solo developers thrive in Turkey’s gaming industry, but writers, artists, and junior programmers are being left behind.</dcterms:abstract>
+        <dc:date>2026-07-20T10:00:00+00:00</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://restofworld.org/2026/ai-video-games-developer-jobs/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-03 14:22:45</dcterms:dateSubmitted>
+        <z:language>en-US</z:language>
+    </bib:Document>
+    <bib:Document rdf:about="https://www.captechu.edu/blog/ai-in-video-game-development">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Laurel</foaf:surname>
+                        <foaf:givenName>Capitol Technology University 11301 Springfield Road</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                       <foaf:surname>Md 20708 888.522.7486</foaf:surname>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:title>AI in Video Game Development: From Smarter NPCs to Procedural Worlds | Capitol Technology University</dc:title>
+        <dcterms:abstract>Artificial Intelligence is transforming the video game development industry. From smarter NPCs to procedurally generated worlds, AI is unlocking creativity on an unprecedented scale. At Capitol Tech, we’re preparing the next generation of developers to le</dcterms:abstract>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.captechu.edu/blog/ai-in-video-game-development</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-09-03 14:21:48</dcterms:dateSubmitted>
+        <z:shortTitle>AI in Video Game Development</z:shortTitle>
+        <z:language>en</z:language>
+    </bib:Document>
+    <bib:Book rdf:about="urn:isbn:9781906897550">
+        <z:itemType>book</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Series><dc:title>Future Media</dc:title></bib:Series>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Goldsmiths Press Goldsmiths Press [Imprint]</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:editors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ruffino</foaf:surname>
+                        <foaf:givenName>Paolo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:editors>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ruffino</foaf:surname>
+                        <foaf:givenName>Paolo</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Cultural and media studies</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Cultural studies</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Society and Social Sciences</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Society and culture: general</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>ai</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>business</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>clever gifts</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>computer</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>computer books</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>computers</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>culture</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>economics</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>fun gifts</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>fun gifts for adults</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>future</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>game guides</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>gamer gifts</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>games</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>gaming</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>gifts</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>gifts for her</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>gifts for him</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>gifts for men</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>gifts for women</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>history</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>history books</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>innovation</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>internet</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>language</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>philosophy</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>political books</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>politics</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>pop culture</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>psychology</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>social</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>sociology</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>sociology books</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>tech</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>technology</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>video game</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>video game art</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>video game book</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>video game books</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>video game collectibles</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>video game gifts</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>video game guides</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>writing</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Future Gaming: Creative Interventions in Video Game Culture</dc:title>
+        <dcterms:abstract>This book is not about the future of video games. It is not an attempt to predict the moods of the market, the changing profile of gamers, the benevolence or malevolence of the medium. There are sufficient bodies dedicated to those predictions - and this book is about them. It is about the ways in which the past, present and future notion of games are narrated and negotiated by a small group of producers, journalists, and gamers, and about how invested these narrators are in telling the story of tomorrow</dcterms:abstract>
+        <dc:date>2018</dc:date>
+        <z:numPages>1</z:numPages>
+        <dc:identifier>ISBN 9781906897550</dc:identifier>
+        <z:shortTitle>Future Gaming</z:shortTitle>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>Library Catalog (Blacklight)</z:libraryCatalog>
+    </bib:Book>
+</rdf:RDF>
