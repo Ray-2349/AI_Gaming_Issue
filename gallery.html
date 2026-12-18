@@ -29,6 +29,45 @@
     <h3>Fortnite</h3>
     <img src="img/examples/Darth vader.jpg" alt="Darth Vader">
   </section>
+  <hr>
+<a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/no-ai-small.svg" alt="No AI" height="20"></a>
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png" /></a><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"></a>
+<is-land on:visible>
+    <span id="footer-datetime"></span>
+    <template data-island>
+        <script>
+            const el = document.getElementById("footer-dateline");
+            const now = new Date();
+            el.textContent = newIntl.DateTimeFormat(underfined, {
+                dateStyle: "medium", timeStyle: "short"
+            }).format(now);
+            el.setAttribute("datetime", now.toISOString());
+        </script>
+    </template>
+</is-land>
+
+<strong>Page last updated:</strong>
+
+  <time class="fmt-date" datetime="2026-12-08T23:06:22-05:00">2026-12-08T23:06:22-05:00</time>
+
+&middot;
+<strong>Site last built:</strong>
+<time class="fmt-date" datetime="2026-12-18T17:43:07.726Z">2026-12-18T17:43:07.726Z</time>
+
+<is-land on:visible>
+  <template data-island>
+    <script type="module">
+      const fmt = new Intl.DateTimeFormat(undefined, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      });
+      document.querySelectorAll("time.fmt-date").forEach((el) => {
+        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+      });
+    </script>
+  </template>
+</is-land>
+</hr>
 </div>
 
   <template data-island>
