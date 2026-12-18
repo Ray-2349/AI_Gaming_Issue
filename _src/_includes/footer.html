@@ -1,0 +1,41 @@
+<hr>
+<a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/no-ai-small.svg" alt="No AI" height="20"></a>
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png" /></a><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"></a>
+<is-land on:visible>
+    <span id="footer-datetime"></span>
+    <template data-island>
+        <script>
+            const el = document.getElementById("footer-dateline");
+            const now = new Date();
+            el.textContent = newIntl.DateTimeFormat(underfined, {
+                dateStyle: "medium", timeStyle: "short"
+            }).format(now);
+            el.setAttribute("datetime", now.toISOString());
+        </script>
+    </template>
+</is-land>
+
+<strong>Page last updated:</strong>
+{% if gitLastCommit %}
+  <time class="fmt-date" datetime="{{ gitLastCommit }}">{{ gitLastCommit }}</time>
+{% else %}
+  <em>not yet committed</em>
+{% endif %}
+&middot;
+<strong>Site last built:</strong>
+<time class="fmt-date" datetime="{{ build.timestamp }}">{{ build.timestamp }}</time>
+
+<is-land on:visible>
+  <template data-island>
+    <script type="module">
+      const fmt = new Intl.DateTimeFormat(undefined, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      });
+      document.querySelectorAll("time.fmt-date").forEach((el) => {
+        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+      });
+    </script>
+  </template>
+</is-land>
+</hr>
