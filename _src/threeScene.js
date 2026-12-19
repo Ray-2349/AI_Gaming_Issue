@@ -85,7 +85,7 @@ const controls = new OrbitControls(camera, renderer.domElement);
 
 // Background
 
-const Doom = new THREE.TextureLoader().load("images/doom.jpg");
+const Doom = new THREE.TextureLoader().load("img/examples/skynet.png");
 
 scene.background = Doom;
 
@@ -118,7 +118,7 @@ scene.add(DoomMesh);
   renderer.render(scene, camera);
 }
 
-const normalTexture = new THREE.TextureLoader().load("images/normals/Doomsday");
+const normalTexture = new THREE.TextureLoader().load("img/examples/AM.jpg");
 
 // Normal Texture Map
 
