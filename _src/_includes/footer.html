@@ -5,9 +5,9 @@
     <span id="footer-datetime"></span>
     <template data-island>
         <script>
-            const el = document.getElementById("footer-dateline");
+            const el = document.getElementById("footer-datetime");
             const now = new Date();
-            el.textContent = newIntl.DateTimeFormat(underfined, {
+            el.textContent = new Intl.DateTimeFormat(undefined, {
                 dateStyle: "medium", timeStyle: "short"
             }).format(now);
             el.setAttribute("datetime", now.toISOString());
