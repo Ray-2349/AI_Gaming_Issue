@@ -25,6 +25,8 @@
     
       <li><a href="#disclosure-and-player-trust">Disclosure and player trust</a></li>
     
+      <li><a href="#what-to-do-next">What to do next</a></li>
+    
     </ul>
   </nav>
 
@@ -95,6 +97,13 @@
 
   </section>
   
+  <section id="what-to-do-next">
+    <h2>What to do next</h2>
+    
+    <p>AI does create problems whether it's used carefully or not. The gaming industry will inevitably use more AI in the development however there are those developers that will use this new tool within reason or not at all. All anyone can do is to wait and see for themselves as AI is here to stay.</p>
+
+  </section>
+  
   <hr>
 <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/no-ai-small.svg" alt="No AI" height="20"></a>
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png" /></a><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"></a>
@@ -102,9 +111,9 @@
     <span id="footer-datetime"></span>
     <template data-island>
         <script>
-            const el = document.getElementById("footer-dateline");
+            const el = document.getElementById("footer-datetime");
             const now = new Date();
-            el.textContent = newIntl.DateTimeFormat(underfined, {
+            el.textContent = new Intl.DateTimeFormat(undefined, {
                 dateStyle: "medium", timeStyle: "short"
             }).format(now);
             el.setAttribute("datetime", now.toISOString());
@@ -118,7 +127,7 @@
 
 &middot;
 <strong>Site last built:</strong>
-<time class="fmt-date" datetime="2026-12-18T18:08:06.703Z">2026-12-18T18:08:06.703Z</time>
+<time class="fmt-date" datetime="2026-12-19T21:37:39.859Z">2026-12-19T21:37:39.859Z</time>
 
 <is-land on:visible>
   <template data-island>
@@ -134,4 +143,5 @@
   </template>
 </is-land>
 </hr>
+
 </main>

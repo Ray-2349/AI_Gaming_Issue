@@ -1,3 +1,5 @@
+<!doctype html>
+<html lang="en">
 <head>
 <link rel="stylesheet" href="css/Gallery.css">
 <script type="module" src="js/is-land.js"></script>
@@ -5,17 +7,18 @@
     <a href="index.html">Home</a> <a href="gallery.html">Gallery</a> <a href="guide.html">Guide</a> <a href="https://www.zotero.org/groups/6650816/ai_in_gaming/library">Zotero</a>
 </nav>
 </head>
+<body>
 <h2>Welcome to my gallery.</h2>
 <p>Please press all buttons to view information.</p>
 <h1>This images are taken from games that have caused controversy due to AI use.</h1>
 
-
+<is-land on:visible>
 <div id="gallery" v-scope="{ active: 'all' }">
   <div class="filters">
     <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
     <button @click="active = 'Positive'" :class="{ on: active === 'Positive' }" :aria-pressed="active === 'Positive'">Positive</button>
-    <button @click="active = 'Negative'" :class="{ on: active === 'Negative' }" :aria-pressed="active === 'negative'">Negative</button>
-    <button @click="active = 'Mixed'" :class="{ on: active === 'Mixed' }" :aria-pressed="active === 'mixed'">Mixed</button>
+    <button @click="active = 'Negative'" :class="{ on: active === 'Negative' }" :aria-pressed="active === 'Negative'">Negative</button>
+    <button @click="active = 'Mixed'" :class="{ on: active === 'Mixed' }" :aria-pressed="active === 'Mixed'">Mixed</button>
   </div>
   <section class ="topic" v-show="active === 'all' || active === 'Positive'">
     <h3>Big Walk</h3>
@@ -29,6 +32,23 @@
     <h3>Fortnite</h3>
     <img src="img/examples/Darth vader.jpg" alt="Darth Vader">
   </section>
+
+</div>
+
+  <template data-island>
+    <script type="module">
+      import { createApp } from './js/petite-vue.js'
+      createApp().mount('#gallery')
+    </script>
+  </template>
+
+</is-land>
+<is-land on:visible>
+  <template data-island>
+    <canvas id="bg"></canvas>
+    <script type="module" src="js/threeScene.js"></script>
+  </template>
+</is-land>
   <hr>
 <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/no-ai-small.svg" alt="No AI" height="20"></a>
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png" /></a><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"></a>
@@ -36,9 +56,9 @@
     <span id="footer-datetime"></span>
     <template data-island>
         <script>
-            const el = document.getElementById("footer-dateline");
+            const el = document.getElementById("footer-datetime");
             const now = new Date();
-            el.textContent = newIntl.DateTimeFormat(underfined, {
+            el.textContent = new Intl.DateTimeFormat(undefined, {
                 dateStyle: "medium", timeStyle: "short"
             }).format(now);
             el.setAttribute("datetime", now.toISOString());
@@ -52,7 +72,7 @@
 
 &middot;
 <strong>Site last built:</strong>
-<time class="fmt-date" datetime="2026-12-18T18:08:06.703Z">2026-12-18T18:08:06.703Z</time>
+<time class="fmt-date" datetime="2026-12-19T21:37:39.859Z">2026-12-19T21:37:39.859Z</time>
 
 <is-land on:visible>
   <template data-island>
@@ -68,20 +88,6 @@
   </template>
 </is-land>
 </hr>
-</div>
 
-  <template data-island>
-    <script type="module">
-      import { createApp } from './js/petite-vue.js'
-      createApp().mount('#gallery')
-    </script>
-  </template>
-
-</is-land>
-<is-land on:visible>
-  <template data-island>
-    <div id="scene-container"></div>
-    <script type="module" src="js/threeScene.js"></script>
-  </template>
-</is-land>
-
+</body>
+</html>

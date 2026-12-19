@@ -1,19 +1,19 @@
----
-base.njk
----
+<!doctype html>
+<html lang="en">
 <head>
 <link rel="stylesheet" href="css/Gallery.css">
 <script type="module" src="js/is-land.js"></script>
 {% include "navbar.html" %}
 </head>
+<body>
 {{ content | safe }}
-
+<is-land on:visible>
 <div id="gallery" v-scope="{ active: 'all' }">
   <div class="filters">
     <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
     <button @click="active = 'Positive'" :class="{ on: active === 'Positive' }" :aria-pressed="active === 'Positive'">Positive</button>
-    <button @click="active = 'Negative'" :class="{ on: active === 'Negative' }" :aria-pressed="active === 'negative'">Negative</button>
-    <button @click="active = 'Mixed'" :class="{ on: active === 'Mixed' }" :aria-pressed="active === 'mixed'">Mixed</button>
+    <button @click="active = 'Negative'" :class="{ on: active === 'Negative' }" :aria-pressed="active === 'Negative'">Negative</button>
+    <button @click="active = 'Mixed'" :class="{ on: active === 'Mixed' }" :aria-pressed="active === 'Mixed'">Mixed</button>
   </div>
   <section class ="topic" v-show="active === 'all' || active === 'Positive'">
     <h3>Big Walk</h3>
@@ -27,7 +27,7 @@ base.njk
     <h3>Fortnite</h3>
     <img src="img/examples/Darth vader.jpg" alt="Darth Vader">
   </section>
-  {% include "footer.html" %}
+
 </div>
 
   <template data-island>
@@ -40,8 +40,10 @@ base.njk
 </is-land>
 <is-land on:visible>
   <template data-island>
-    <div id="scene-container"></div>
+    <canvas id="bg"></canvas>
     <script type="module" src="js/threeScene.js"></script>
   </template>
 </is-land>
-
+  {% include "footer.html" %}
+</body>
+</html>
