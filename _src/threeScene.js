@@ -1,130 +1,136 @@
-import * as THREE from 'three';
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 // Scene
 
-        const scene = new THREE.Scene();
+const scene = new THREE.Scene();
 
-        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+const camera = new THREE.PerspectiveCamera(
+  75,
+  window.innerWidth / window.innerHeight,
+  0.1,
+  1000,
+);
 
+// create a new renderer by instating the canvas element in our HTML // file
+const renderer = new THREE.WebGLRenderer({
+  canvas: document.querySelector("#bg"),
+});
 
-        // create a new renderer by instating the canvas element in our HTML // file
-        const renderer = new THREE.WebGLRenderer({
-          canvas: document.querySelector('#bg'),
-        });
+renderer.render(scene, camera);
 
-        renderer.render(scene, camera);
+renderer.setPixelRatio(window.devicePixelRatio);
+renderer.setSize(window.innerWidth, window.innerHeight);
+camera.position.setZ(50);
+camera.position.setX(-3);
 
-        renderer.setPixelRatio(window.devicePixelRatio);
-                renderer.setSize(window.innerWidth, window.innerHeight);
-                camera.position.setZ(50);
-                camera.position.setX(-3);
-        
-        const geometry = new THREE.BoxGeometry(10, 10, 10);
+const geometry = new THREE.BoxGeometry(10, 10, 10);
 
-                //set the color of the basic material in the object parameters `{}`
+//set the color of the basic material in the object parameters `{}`
 
+const cube = new THREE.Mesh(geometry, material);
+const material = new THREE.MeshStandardMaterial({ color: 0xff6347 });
+scene.add(cube);
 
-                const cube = new THREE.Mesh( geometry, material );
-        scene.add( cube );
+cube.position.z = -15;
+cube.position.x = -15;
 
-        cube.position.z = -15;
-                cube.position.x = -15;
+cube.rotation.x = 2;
+cube.rotation.y = 0.5;
 
-        cube.rotation.x = 2;
-                cube.rotation.y = .5;
-        
-        const ico = new THREE.IcosahedronGeometry(10);
-                const icoMaterial = new THREE.MeshPhongMaterial({ color: 0x00ff00 });
-                const icoMesh = new THREE.Mesh(ico, icoMaterial);
+const ico = new THREE.IcosahedronGeometry(10);
+const icoMaterial = new THREE.MeshPhongMaterial({ color: 0x00ff00 });
+const icoMesh = new THREE.Mesh(ico, icoMaterial);
 
-                scene.add(icoMesh);
+scene.add(icoMesh);
 
-                icoMesh.position.z= -15;
-                icoMesh.position.x= 15;
+icoMesh.position.z = -15;
+icoMesh.position.x = 15;
 
-        //Light
+//Light
 
-                const pointLight = new THREE.PointLight(0xffffff);
-                pointLight.position.set(0, -10, 10);
+const pointLight = new THREE.PointLight(0xffffff);
+pointLight.position.set(0, -10, 10);
 
-                const ambientLight = new THREE.AmbientLight(0xffffff);
-                ambientLight.position.set(25, -15, -400);
+const ambientLight = new THREE.AmbientLight(0xffffff);
+ambientLight.position.set(25, -15, -400);
 
-                scene.add(pointLight);
-                scene.add(ambientLight);
-                const material = new THREE.MeshStandardMaterial( { color: 0xFF6347 } );
-        
-        function animate() {
-                requestAnimationFrame( animate );
-                // slowly rotate the cube:
-                cube.rotation.x += 0.01;
-                cube.rotation.y += 0.01;
-                // rotate the icosahedron a little faster in the opposite direction:
-                icoMesh.rotation.z += -0.03
-                icoMesh.rotation.y += -0.03
+scene.add(pointLight);
+scene.add(ambientLight);
 
-                renderer.render( scene, camera );
-                }
-        animate();
+function animate() {
+  requestAnimationFrame(animate);
+  // slowly rotate the cube:
+  cube.rotation.x += 0.01;
+  cube.rotation.y += 0.01;
+  // rotate the icosahedron a little faster in the opposite direction:
+  icoMesh.rotation.z += -0.03;
+  icoMesh.rotation.y += -0.03;
 
-        // Helpers
-                
-                const lightHelper = new THREE.PointLightHelper(pointLight);
+  renderer.render(scene, camera);
+}
 
-                scene.add(lightHelper);
+// Helpers
 
-                const gridHelper = new THREE.GridHelper(200,50);
+const lightHelper = new THREE.PointLightHelper(pointLight);
 
-        scene.add(gridHelper)
+scene.add(lightHelper);
 
-        // Orbit Control
+const gridHelper = new THREE.GridHelper(200, 50);
 
-                const controls = new OrbitControls(camera, renderer.domElement)
+scene.add(gridHelper);
 
-        // Background
+// Orbit Control
 
-                const Doom = new THREE.TextureLoader().load('images/doom.jpg')
+const controls = new OrbitControls(camera, renderer.domElement);
 
-                scene.background = Doom;
-        
-        // Object texture mapping
+// Background
 
-                const DoomTexture = new THREE.TextureLoader().load('images/Doom-Doom-Stops-Stormbreaker.jpg')
+const Doom = new THREE.TextureLoader().load("images/doom.jpg");
 
-                const sphereGeometry = new THREE.SphereGeometry( 10, 22, 10 );
+scene.background = Doom;
 
-                const DoomMaterial = new THREE.MeshBasicMaterial({map: DoomTexture})
+// Object texture mapping
 
-                const DoomMesh = new THREE.Mesh(sphereGeometry, DoomMaterial);
+const DoomTexture = new THREE.TextureLoader().load(
+  "images/Doom-Doom-Stops-Stormbreaker.jpg",
+);
 
-                scene.add(DoomMesh);
+const sphereGeometry = new THREE.SphereGeometry(10, 22, 10);
 
-                 {
-                        requestAnimationFrame( animate );
-                        // slowly rotate the cube:
-                        cube.rotation.x += 0.01;
-                        cube.rotation.y += 0.01;
-                        // rotate the icosahedron a little faster in the opposite direction:
-                        icoMesh.rotation.z += -0.03
-                        icoMesh.rotation.y += -0.03
-                        // rotate the smiley sphere on the Y axis:
-                        smileMesh.rotation.y += 0.05
-                        controls.update()
+const DoomMaterial = new THREE.MeshBasicMaterial({ map: DoomTexture });
 
-                        renderer.render( scene, camera );
-                }
+const DoomMesh = new THREE.Mesh(sphereGeometry, DoomMaterial);
 
-                const normalTexture = new THREE.TextureLoader().load('images/normals/Doomsday')
+scene.add(DoomMesh);
 
-                // Normal Texture Map
+{
+  requestAnimationFrame(animate);
+  // slowly rotate the cube:
+  cube.rotation.x += 0.01;
+  cube.rotation.y += 0.01;
+  // rotate the icosahedron a little faster in the opposite direction:
+  icoMesh.rotation.z += -0.03;
+  icoMesh.rotation.y += -0.03;
+  // rotate the smiley sphere on the Y axis:
+  DoomMesh.rotation.y += 0.05;
+  controls.update();
 
-                        const torusGeo = new THREE.TorusKnotGeometry( 5, 1, 250, 5, 9, 15 );
-                        const torusMaterial = new THREE.MeshStandardMaterial( {
-                        normalMap: normalTexture,
-                        roughness: 0,
-                        metalness: .8
-                        } );
+  renderer.render(scene, camera);
+}
 
-                        const torusKnot = new THREE.Mesh( torusGeo, torusMaterial );
+const normalTexture = new THREE.TextureLoader().load("images/normals/Doomsday");
 
-                        scene.add( torusKnot );
-                        torusKnot.position.y = 20
+// Normal Texture Map
+
+const torusGeo = new THREE.TorusKnotGeometry(5, 1, 250, 5, 9, 15);
+const torusMaterial = new THREE.MeshStandardMaterial({
+  normalMap: normalTexture,
+  roughness: 0,
+  metalness: 0.8,
+});
+
+const torusKnot = new THREE.Mesh(torusGeo, torusMaterial);
+
+scene.add(torusKnot);
+torusKnot.position.y = 20;
+animate();
